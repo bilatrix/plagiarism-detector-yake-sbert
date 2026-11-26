@@ -1,0 +1,31 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# --- Secrets: NEVER commit ---
+.env
+.env.*
+*.pem
+*service-account*.json
+
+# --- Data & models (too big / licensed) ---
+data/
+models/
+*.zip
+*.xlsx
+
+# --- Experiment outputs: keep only figures & summaries ---
+results/**/scores.csv
+results/**/threshold_sweep.csv
+*.db
+
+# --- Notebook / editor noise ---
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

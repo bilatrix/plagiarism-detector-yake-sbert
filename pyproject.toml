@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pandet"
+version = "0.1.0"
+description = "Idea plagiarism detection with YAKE and Sentence Transformers"
+requires-python = ">=3.10"
+dependencies = ["yake", "pandas", "numpy", "tqdm", "requests", "scikit-learn", "matplotlib"]
+
+[project.optional-dependencies]
+sbert = ["sentence-transformers"]
+api = ["fastapi>=0.110", "uvicorn[standard]", "python-multipart"]
+dev = ["pytest", "httpx", "fastapi>=0.110", "python-multipart"]
+
+[project.scripts]
+pandet = "pandet.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
